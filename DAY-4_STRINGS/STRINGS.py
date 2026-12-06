@@ -1,11 +1,10 @@
-
 # Single line comment
-letter = 'P'                # A string could be a single character or a bunch of texts
-print(letter)               # P
-print(len(letter))          # 1
+letter = 'P'  # A string could be a single character or a bunch of texts
+print(letter)  # P
+print(len(letter))  # 1
 greeting = 'Hello, World!'  # String could be  a single or double quote,"Hello, World!"
-print(greeting)             # Hello, World!
-print(len(greeting))        # 13
+print(greeting)  # Hello, World!
+print(len(greeting))  # 13
 sentence = "I hope you are enjoying 30 days of python challenge"
 print(sentence)
 
@@ -28,7 +27,7 @@ full_name = first_name + space + last_name
 print(full_name)  # Asabeneh Yetayeh
 # Checking length of a string using len() builtin function
 print(len(first_name))  # 8
-print(len(last_name))   # 7
+print(len(last_name))  # 7
 print(len(first_name) > len(last_name))  # True
 print(len(full_name))  # 15
 
@@ -68,9 +67,9 @@ last_three = language[3:6]
 print(last_three)  # hon
 # Another way
 last_three = language[-3:]
-print(last_three)   # hon
+print(last_three)  # hon
 last_three = language[3:]
-print(last_three)   # hon
+print(last_three)  # hon
 
 # Skipping character while splitting Python strings
 language = 'Python'
@@ -103,13 +102,13 @@ print(challenge.count('th'))  # 2`
 # endswith(): Checks if a string ends with a specified ending
 
 challenge = 'thirty days of python'
-print(challenge.endswith('on'))   # True
+print(challenge.endswith('on'))  # True
 print(challenge.endswith('tion'))  # False
 
 # expandtabs(): Replaces tab character with spaces, default tab size is 8. It takes tab size argument
 
 challenge = 'thirty\tdays\tof\tpython'
-print(challenge.expandtabs())   # 'thirty  days    of      python'
+print(challenge.expandtabs())  # 'thirty  days    of      python'
 print(challenge.expandtabs(10))  # 'thirty    days      of        python'
 
 # find(): Returns the index of first occurrence of substring
@@ -157,7 +156,7 @@ print(challenge.isalnum())  # False
 challenge = 'thirty days of python'
 print(challenge.isalpha())  # True
 num = '123'
-print(num.isalpha())      # False
+print(num.isalpha())  # False
 
 # isdecimal(): Checks Decimal Characters
 
@@ -170,7 +169,7 @@ print(challenge.find('th'))  # 0
 challenge = 'Thirty'
 print(challenge.isdigit())  # False
 challenge = '30'
-print(challenge.isdigit())   # True
+print(challenge.isdigit())  # True
 
 # isdecimal():Checks decimal characters
 
@@ -179,14 +178,12 @@ print(num.isdecimal())  # True
 num = '10.5'
 print(num.isdecimal())  # False
 
-
 # isidentifier():Checks for valid identifier means it check if a string is a valid variable name
 
 challenge = '30DaysOfPython'
 print(challenge.isidentifier())  # False, because it starts with a number
 challenge = 'thirty_days_of_python'
 print(challenge.isidentifier())  # True
-
 
 # islower():Checks if all alphabets in a string are lowercase
 
@@ -202,12 +199,11 @@ print(challenge.isupper())  # False
 challenge = 'THIRTY DAYS OF PYTHON'
 print(challenge.isupper())  # True
 
-
 # isnumeric():Checks numeric characters
 
 num = '10'
-print(num.isnumeric())      # True
-print('ten'.isnumeric())    # False
+print(num.isnumeric())  # True
+print('ten'.isnumeric())  # False
 
 # join(): Returns a concatenated string
 
@@ -238,7 +234,7 @@ print(challenge.title())  # Thirty Days Of Python
 # swapcase(): Checks if String Starts with the Specified String
 
 challenge = 'thirty days of python'
-print(challenge.swapcase())   # THIRTY DAYS OF PYTHON
+print(challenge.swapcase())  # THIRTY DAYS OF PYTHON
 challenge = 'Thirty Days Of Python'
 print(challenge.swapcase())  # tHIRTY dAYS oF pYTHON
 

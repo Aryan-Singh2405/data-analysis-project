@@ -1,4 +1,4 @@
-#Day 2: 30 Days of Python programming
+# Day 2: 30 Days of Python programming
 '''
 first_name = "John"
 last_name = "Doe"
