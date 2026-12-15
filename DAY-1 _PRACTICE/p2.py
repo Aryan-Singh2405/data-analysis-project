@@ -1,14 +1,14 @@
-# number = int(input('Enter a number: '))
-# while number < 0 or number > 10:
-#     print("Please enter a number between 0 and 10.")
-#     number = int(input('Enter a number: '))
-#
-# print(f"{number} is valid")
+number = int(input('Enter a number: '))
+while number < 0 or number > 10:
+    print("Please enter a number between 0 and 10.")
+    number = int(input('Enter a number: '))
 
-# no = 100
-# while no > 0:
-#     print(no)
-#     no //=2
+print(f"{number} is valid")
+
+no = 100
+while no > 0:
+    print(no)
+    no //= 2
 
 
 def greeet(first_name, last_name):
