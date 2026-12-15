@@ -6,6 +6,7 @@
     </content>
     <orderEntry type="jdk" jdkName="~/PycharmProjects/data-analysis-project/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="module" module-name="JupyterProject" />
+    <orderEntry type="module" module-name="MACHINE-LEARNING" />
+    <orderEntry type="module" module-name="MACHINE-LEARNING" />
   </component>
 </module>
